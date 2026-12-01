@@ -1,0 +1,256 @@
+jd_id,title,company,model_tag,skill,verdict,reason,level,label
+JD001,Data Analyst Intern,Kite Learning,Statistics,Statistics,right,asked for in text,required,exact
+JD001,Data Analyst Intern,Kite Learning,Microsoft Excel,Microsoft Excel,right,asked for in text,required,exact
+JD001,Data Analyst Intern,Kite Learning,Teamwork,,wrong,not on the skill list,,off_list
+JD001,Data Analyst Intern,Kite Learning,Python,Python,right,asked for in text,required,exact
+JD001,Data Analyst Intern,Kite Learning,,Data Cleaning,missed,optional skill not tagged,optional,
+JD002,Frontend Developer Intern,Orbit Logistics,TypeScript,TypeScript,right,asked for in text,required,exact
+JD002,Frontend Developer Intern,Orbit Logistics,JavaScript,JavaScript,right,asked for in text,required,exact
+JD002,Frontend Developer Intern,Orbit Logistics,CSS,CSS,right,asked for in text,required,exact
+JD002,Frontend Developer Intern,Orbit Logistics,,React,missed,required skill not tagged,required,
+JD002,Frontend Developer Intern,Orbit Logistics,,HTML,missed,optional skill not tagged,optional,
+JD003,Backend Developer Intern,Vayu Mobility,REST APIs,REST APIs,right,asked for in text,required,exact
+JD003,Backend Developer Intern,Vayu Mobility,PostgreSQL,PostgreSQL,right,asked for in text,required,exact
+JD003,Backend Developer Intern,Vayu Mobility,Node,Node.js,right,asked for in text (non-list name),required,synonym
+JD003,Backend Developer Intern,Vayu Mobility,Leadership,,wrong,not on the skill list,,off_list
+JD003,Backend Developer Intern,Vayu Mobility,Docker,Docker,right,asked for in text,required,exact
+JD003,Backend Developer Intern,Vayu Mobility,,Git,missed,required skill not tagged,required,
+JD003,Backend Developer Intern,Vayu Mobility,,Python,missed,optional skill not tagged,optional,
+JD004,Content Writer Intern,Orbit Logistics,SEO,SEO,right,asked for in text,optional,exact
+JD004,Content Writer Intern,Orbit Logistics,WordPress,WordPress,right,asked for in text,required,exact
+JD004,Content Writer Intern,Orbit Logistics,Research,Research,right,asked for in text,required,exact
+JD004,Content Writer Intern,Orbit Logistics,Content Writing,Content Writing,right,asked for in text,required,exact
+JD004,Content Writer Intern,Orbit Logistics,SAP,SAP,wrong,on the list but not asked for in text,,exact
+JD005,Marketing Intern,Nimbus AI Labs,Email Marketing,Email Marketing,right,asked for in text,required,exact
+JD005,Marketing Intern,Nimbus AI Labs,Google Analytics,Google Analytics,right,asked for in text,required,exact
+JD005,Marketing Intern,Nimbus AI Labs,Canva,Canva,right,asked for in text,required,exact
+JD005,Marketing Intern,Nimbus AI Labs,Copywriting,Copywriting,right,asked for in text,required,exact
+JD005,Marketing Intern,Nimbus AI Labs,Machine Learning,Machine Learning,wrong,on the list but not asked for in text,,exact
+JD005,Marketing Intern,Nimbus AI Labs,Social Media Marketing,Social Media Marketing,right,asked for in text,optional,exact
+JD006,UI/UX Design Intern,Kite Learning,Design Systems,Design Systems,right,asked for in text,required,exact
+JD006,UI/UX Design Intern,Kite Learning,User Research,User Research,right,asked for in text,required,exact
+JD006,UI/UX Design Intern,Kite Learning,Wireframing,Wireframing,right,asked for in text,required,exact
+JD006,UI/UX Design Intern,Kite Learning,Figma,Figma,right,asked for in text,required,exact
+JD006,UI/UX Design Intern,Kite Learning,,Prototyping,missed,optional skill not tagged,optional,
+JD007,Finance Intern,Lumen Cloud Systems,Financial Modeling,Financial Modelling,right,asked for in text (non-list name),required,synonym
+JD007,Finance Intern,Lumen Cloud Systems,Accounting,Accounting,right,asked for in text,required,exact
+JD007,Finance Intern,Lumen Cloud Systems,Microsoft Excel,Microsoft Excel,right,asked for in text,required,exact
+JD007,Finance Intern,Lumen Cloud Systems,GST,GST,right,asked for in text,required,exact
+JD007,Finance Intern,Lumen Cloud Systems,Kubernetes,Kubernetes,wrong,on the list but not asked for in text,,exact
+JD007,Finance Intern,Lumen Cloud Systems,,Tally,missed,optional skill not tagged,optional,
+JD008,Machine Learning Intern,Tarang Media,Python,Python,right,asked for in text,required,exact
+JD008,Machine Learning Intern,Tarang Media,Statistics,Statistics,right,asked for in text,required,exact
+JD008,Machine Learning Intern,Tarang Media,SQL,SQL,right,asked for in text,required,exact
+JD008,Machine Learning Intern,Tarang Media,Time Management,,wrong,not on the skill list,,off_list
+JD008,Machine Learning Intern,Tarang Media,PyTorch,PyTorch,right,asked for in text,required,exact
+JD008,Machine Learning Intern,Tarang Media,,Machine Learning,missed,required skill not tagged,required,
+JD008,Machine Learning Intern,Tarang Media,,Pandas,missed,optional skill not tagged,optional,
+JD009,Customer Support Intern,Saffron Foods,Zendesk,Zendesk,right,asked for in text,optional,exact
+JD009,Customer Support Intern,Saffron Foods,Customer Support,Customer Support,right,asked for in text,required,exact
+JD009,Customer Support Intern,Saffron Foods,Written English,Written English,right,asked for in text,required,exact
+JD009,Customer Support Intern,Saffron Foods,,Microsoft Excel,missed,required skill not tagged,required,
+JD010,HR Intern,Tarang Media,Recruiting,Recruiting,right,asked for in text,required,exact
+JD010,HR Intern,Tarang Media,,Interviewing,missed,required skill not tagged,required,
+JD010,HR Intern,Tarang Media,,HR Operations,missed,required skill not tagged,required,
+JD010,HR Intern,Tarang Media,,Microsoft Excel,missed,optional skill not tagged,optional,
+JD011,Data Analyst Intern,Vayu Mobility,SQL,SQL,right,asked for in text,required,exact
+JD011,Data Analyst Intern,Vayu Mobility,Power BI,Power BI,right,asked for in text,required,exact
+JD011,Data Analyst Intern,Vayu Mobility,Data Cleaning,Data Cleaning,right,asked for in text,required,exact
+JD011,Data Analyst Intern,Vayu Mobility,Leadership,,wrong,not on the skill list,,off_list
+JD011,Data Analyst Intern,Vayu Mobility,Python,Python,right,asked for in text,optional,exact
+JD011,Data Analyst Intern,Vayu Mobility,Tableau,Tableau,right,asked for in text,required,exact
+JD011,Data Analyst Intern,Vayu Mobility,Microsoft Excel,Microsoft Excel,right,asked for in text,required,exact
+JD012,Frontend Developer Intern,Lumen Cloud Systems,TypeScript,TypeScript,right,asked for in text,required,exact
+JD012,Frontend Developer Intern,Lumen Cloud Systems,Kubernetes,Kubernetes,wrong,on the list but not asked for in text,,exact
+JD012,Frontend Developer Intern,Lumen Cloud Systems,CSS,CSS,right,asked for in text,required,exact
+JD012,Frontend Developer Intern,Lumen Cloud Systems,Git,Git,right,asked for in text,required,exact
+JD012,Frontend Developer Intern,Lumen Cloud Systems,,HTML,missed,optional skill not tagged,optional,
+JD013,Backend Developer Intern,Pebble Health,Problem Solving,,wrong,not on the skill list,,off_list
+JD013,Backend Developer Intern,Pebble Health,Python,Python,right,asked for in text,required,exact
+JD013,Backend Developer Intern,Pebble Health,Node,Node.js,right,asked for in text (non-list name),required,synonym
+JD013,Backend Developer Intern,Pebble Health,,PostgreSQL,missed,required skill not tagged,required,
+JD013,Backend Developer Intern,Pebble Health,,Docker,missed,optional skill not tagged,optional,
+JD014,Content Writer Intern,Pebble Health,Research,Research,right,asked for in text,required,exact
+JD014,Content Writer Intern,Pebble Health,SEO,SEO,right,asked for in text,required,exact
+JD014,Content Writer Intern,Pebble Health,,Content Writing,missed,required skill not tagged,required,
+JD014,Content Writer Intern,Pebble Health,,WordPress,missed,optional skill not tagged,optional,
+JD015,Marketing Intern,Saffron Foods,Email Marketing,Email Marketing,right,asked for in text,required,exact
+JD015,Marketing Intern,Saffron Foods,Copywriting,Copywriting,right,asked for in text,required,exact
+JD015,Marketing Intern,Saffron Foods,Leadership,,wrong,not on the skill list,,off_list
+JD015,Marketing Intern,Saffron Foods,Google Analytics,Google Analytics,right,asked for in text,required,exact
+JD015,Marketing Intern,Saffron Foods,,Canva,missed,required skill not tagged,required,
+JD015,Marketing Intern,Saffron Foods,,Social Media Marketing,missed,optional skill not tagged,optional,
+JD016,UI/UX Design Intern,Saffron Foods,Prototyping,Prototyping,right,asked for in text,required,exact
+JD016,UI/UX Design Intern,Saffron Foods,Design Systems,Design Systems,right,asked for in text,required,exact
+JD016,UI/UX Design Intern,Saffron Foods,,Figma,missed,required skill not tagged,required,
+JD016,UI/UX Design Intern,Saffron Foods,,Wireframing,missed,optional skill not tagged,optional,
+JD017,Finance Intern,Kosha Fintech,Tally,Tally,right,asked for in text,required,exact
+JD017,Finance Intern,Kosha Fintech,Accounting,Accounting,right,asked for in text,required,exact
+JD017,Finance Intern,Kosha Fintech,Financial Modeling,Financial Modelling,right,asked for in text (non-list name),required,synonym
+JD017,Finance Intern,Kosha Fintech,,GST,missed,optional skill not tagged,optional,
+JD018,Machine Learning Intern,Kosha Fintech,Pandas,Pandas,right,asked for in text,required,exact
+JD018,Machine Learning Intern,Kosha Fintech,SQL,SQL,right,asked for in text,required,exact
+JD018,Machine Learning Intern,Kosha Fintech,Machine Learning,Machine Learning,right,asked for in text,required,exact
+JD018,Machine Learning Intern,Kosha Fintech,PyTorch,PyTorch,right,asked for in text,required,exact
+JD018,Machine Learning Intern,Kosha Fintech,Blockchain,Blockchain,wrong,on the list but not asked for in text,,exact
+JD018,Machine Learning Intern,Kosha Fintech,,Statistics,missed,optional skill not tagged,optional,
+JD019,Customer Support Intern,Tarang Media,Microsoft Excel,Microsoft Excel,right,asked for in text,required,exact
+JD019,Customer Support Intern,Tarang Media,Teamwork,,wrong,not on the skill list,,off_list
+JD019,Customer Support Intern,Tarang Media,Customer Support,Customer Support,right,asked for in text,required,exact
+JD019,Customer Support Intern,Tarang Media,,Written English,missed,required skill not tagged,required,
+JD019,Customer Support Intern,Tarang Media,,Zendesk,missed,optional skill not tagged,optional,
+JD020,HR Intern,Pebble Health,Recruiting,Recruiting,right,asked for in text,required,exact
+JD020,HR Intern,Pebble Health,Interviewing,Interviewing,right,asked for in text,required,exact
+JD020,HR Intern,Pebble Health,Excel,Microsoft Excel,right,asked for in text (non-list name),required,synonym
+JD020,HR Intern,Pebble Health,,HR Operations,missed,optional skill not tagged,optional,
+JD021,Data Analyst Intern,Brightlane Retail,Tableau,Tableau,right,asked for in text,required,exact
+JD021,Data Analyst Intern,Brightlane Retail,Data Cleaning,Data Cleaning,right,asked for in text,required,exact
+JD021,Data Analyst Intern,Brightlane Retail,SQL,SQL,right,asked for in text,required,exact
+JD021,Data Analyst Intern,Brightlane Retail,Statistics,Statistics,right,asked for in text,required,exact
+JD021,Data Analyst Intern,Brightlane Retail,,Python,missed,optional skill not tagged,optional,
+JD022,Frontend Developer Intern,Kite Learning,Git,Git,right,asked for in text,optional,exact
+JD022,Frontend Developer Intern,Kite Learning,React,React,right,asked for in text,required,exact
+JD022,Frontend Developer Intern,Kite Learning,CSS,CSS,right,asked for in text,required,exact
+JD022,Frontend Developer Intern,Kite Learning,TypeScript,TypeScript,right,asked for in text,required,exact
+JD022,Frontend Developer Intern,Kite Learning,JS,JavaScript,right,asked for in text (non-list name),required,synonym
+JD022,Frontend Developer Intern,Kite Learning,,HTML,missed,required skill not tagged,required,
+JD023,Backend Developer Intern,Pebble Health,Node,Node.js,right,asked for in text (non-list name),required,synonym
+JD023,Backend Developer Intern,Pebble Health,Docker,Docker,right,asked for in text,required,exact
+JD023,Backend Developer Intern,Pebble Health,API,REST APIs,right,asked for in text (non-list name),required,synonym
+JD023,Backend Developer Intern,Pebble Health,Python,Python,right,asked for in text,required,exact
+JD023,Backend Developer Intern,Pebble Health,PostgreSQL,PostgreSQL,right,asked for in text,optional,exact
+JD023,Backend Developer Intern,Pebble Health,Communication,,wrong,not on the skill list,,off_list
+JD024,Content Writer Intern,Kosha Fintech,WordPress,WordPress,right,asked for in text,required,exact
+JD024,Content Writer Intern,Kosha Fintech,Copy Editing,Copy Editing,right,asked for in text,required,exact
+JD024,Content Writer Intern,Kosha Fintech,SEO,SEO,right,asked for in text,required,exact
+JD024,Content Writer Intern,Kosha Fintech,,Research,missed,optional skill not tagged,optional,
+JD025,Marketing Intern,Lumen Cloud Systems,Email Marketing,Email Marketing,right,asked for in text,required,exact
+JD025,Marketing Intern,Lumen Cloud Systems,Leadership,,wrong,not on the skill list,,off_list
+JD025,Marketing Intern,Lumen Cloud Systems,Google Analytics,Google Analytics,right,asked for in text,required,exact
+JD025,Marketing Intern,Lumen Cloud Systems,Kubernetes,Kubernetes,wrong,on the list but not asked for in text,,exact
+JD025,Marketing Intern,Lumen Cloud Systems,Canva,Canva,right,asked for in text,required,exact
+JD025,Marketing Intern,Lumen Cloud Systems,,Social Media Marketing,missed,optional skill not tagged,optional,
+JD026,UI/UX Design Intern,Brightlane Retail,Leadership,,wrong,not on the skill list,,off_list
+JD026,UI/UX Design Intern,Brightlane Retail,Design Systems,Design Systems,right,asked for in text,required,exact
+JD026,UI/UX Design Intern,Brightlane Retail,Wireframing,Wireframing,right,asked for in text,required,exact
+JD026,UI/UX Design Intern,Brightlane Retail,Figma,Figma,right,asked for in text,required,exact
+JD026,UI/UX Design Intern,Brightlane Retail,,Prototyping,missed,optional skill not tagged,optional,
+JD027,Finance Intern,Tarang Media,Problem Solving,,wrong,not on the skill list,,off_list
+JD027,Finance Intern,Tarang Media,Tally,Tally,right,asked for in text,required,exact
+JD027,Finance Intern,Tarang Media,Financial Modeling,Financial Modelling,right,asked for in text (non-list name),required,synonym
+JD027,Finance Intern,Tarang Media,,GST,missed,required skill not tagged,required,
+JD027,Finance Intern,Tarang Media,,Accounting,missed,required skill not tagged,required,
+JD027,Finance Intern,Tarang Media,,Microsoft Excel,missed,optional skill not tagged,optional,
+JD028,Machine Learning Intern,Lumen Cloud Systems,Pandas,Pandas,right,asked for in text,required,exact
+JD028,Machine Learning Intern,Lumen Cloud Systems,Python,Python,right,asked for in text,optional,exact
+JD028,Machine Learning Intern,Lumen Cloud Systems,PyTorch,PyTorch,right,asked for in text,required,exact
+JD028,Machine Learning Intern,Lumen Cloud Systems,,Machine Learning,missed,required skill not tagged,required,
+JD029,Customer Support Intern,Kite Learning,Microsoft Excel,Microsoft Excel,right,asked for in text,required,exact
+JD029,Customer Support Intern,Kite Learning,Written English,Written English,right,asked for in text,required,exact
+JD029,Customer Support Intern,Kite Learning,Customer Support,Customer Support,right,asked for in text,optional,exact
+JD029,Customer Support Intern,Kite Learning,,Zendesk,missed,required skill not tagged,required,
+JD030,HR Intern,Kosha Fintech,Excel,Microsoft Excel,right,asked for in text (non-list name),required,synonym
+JD030,HR Intern,Kosha Fintech,Recruiting,Recruiting,right,asked for in text,required,exact
+JD030,HR Intern,Kosha Fintech,HR Operations,HR Operations,right,asked for in text,required,exact
+JD030,HR Intern,Kosha Fintech,Blockchain,Blockchain,wrong,on the list but not asked for in text,,exact
+JD030,HR Intern,Kosha Fintech,Leadership,,wrong,not on the skill list,,off_list
+JD030,HR Intern,Kosha Fintech,,Interviewing,missed,optional skill not tagged,optional,
+JD031,Data Analyst Intern,Tarang Media,Data Cleaning,Data Cleaning,right,asked for in text,required,exact
+JD031,Data Analyst Intern,Tarang Media,Python,Python,right,asked for in text,required,exact
+JD031,Data Analyst Intern,Tarang Media,Communication,,wrong,not on the skill list,,off_list
+JD031,Data Analyst Intern,Tarang Media,Excel,Microsoft Excel,right,asked for in text (non-list name),required,synonym
+JD031,Data Analyst Intern,Tarang Media,Statistics,Statistics,right,asked for in text,required,exact
+JD031,Data Analyst Intern,Tarang Media,,SQL,missed,optional skill not tagged,optional,
+JD032,Frontend Developer Intern,Vayu Mobility,HTML,HTML,right,asked for in text,required,exact
+JD032,Frontend Developer Intern,Vayu Mobility,Git,Git,right,asked for in text,required,exact
+JD032,Frontend Developer Intern,Vayu Mobility,React,React,right,asked for in text,required,exact
+JD032,Frontend Developer Intern,Vayu Mobility,JavaScript,JavaScript,right,asked for in text,required,exact
+JD032,Frontend Developer Intern,Vayu Mobility,,CSS,missed,optional skill not tagged,optional,
+JD033,Backend Developer Intern,Saffron Foods,Node.js,Node.js,right,asked for in text,required,exact
+JD033,Backend Developer Intern,Saffron Foods,Postgres,PostgreSQL,right,asked for in text (non-list name),required,synonym
+JD033,Backend Developer Intern,Saffron Foods,Python,Python,right,asked for in text,required,exact
+JD033,Backend Developer Intern,Saffron Foods,Git,Git,right,asked for in text,required,exact
+JD033,Backend Developer Intern,Saffron Foods,,REST APIs,missed,optional skill not tagged,optional,
+JD034,Content Writer Intern,Pebble Health,WordPress,WordPress,right,asked for in text,required,exact
+JD034,Content Writer Intern,Pebble Health,Content Writing,Content Writing,right,asked for in text,required,exact
+JD034,Content Writer Intern,Pebble Health,Research,Research,right,asked for in text,required,exact
+JD034,Content Writer Intern,Pebble Health,SEO,SEO,right,asked for in text,optional,exact
+JD035,Marketing Intern,Kosha Fintech,Google Analytics,Google Analytics,right,asked for in text,required,exact
+JD035,Marketing Intern,Kosha Fintech,Canva,Canva,right,asked for in text,required,exact
+JD035,Marketing Intern,Kosha Fintech,Blockchain,Blockchain,wrong,on the list but not asked for in text,,exact
+JD035,Marketing Intern,Kosha Fintech,Email Marketing,Email Marketing,right,asked for in text,required,exact
+JD035,Marketing Intern,Kosha Fintech,Social Media Marketing,Social Media Marketing,right,asked for in text,optional,exact
+JD035,Marketing Intern,Kosha Fintech,Copywriting,Copywriting,right,asked for in text,required,exact
+JD036,UI/UX Design Intern,Tarang Media,Wireframing,Wireframing,right,asked for in text,required,exact
+JD036,UI/UX Design Intern,Tarang Media,Figma,Figma,right,asked for in text,required,exact
+JD036,UI/UX Design Intern,Tarang Media,User Research,User Research,right,asked for in text,required,exact
+JD036,UI/UX Design Intern,Tarang Media,,Design Systems,missed,optional skill not tagged,optional,
+JD037,Finance Intern,Kite Learning,Financial Modelling,Financial Modelling,right,asked for in text,required,exact
+JD037,Finance Intern,Kite Learning,Accounting,Accounting,right,asked for in text,required,exact
+JD037,Finance Intern,Kite Learning,Tally,Tally,right,asked for in text,required,exact
+JD037,Finance Intern,Kite Learning,,GST,missed,optional skill not tagged,optional,
+JD038,Machine Learning Intern,Pebble Health,SQL,SQL,right,asked for in text,required,exact
+JD038,Machine Learning Intern,Pebble Health,Python,Python,right,asked for in text,required,exact
+JD038,Machine Learning Intern,Pebble Health,Machine Learning,Machine Learning,right,asked for in text,optional,exact
+JD038,Machine Learning Intern,Pebble Health,Pandas,Pandas,right,asked for in text,required,exact
+JD038,Machine Learning Intern,Pebble Health,PyTorch,PyTorch,right,asked for in text,required,exact
+JD038,Machine Learning Intern,Pebble Health,Statistics,Statistics,right,asked for in text,required,exact
+JD039,Customer Support Intern,Brightlane Retail,Zendesk,Zendesk,right,asked for in text,optional,exact
+JD039,Customer Support Intern,Brightlane Retail,Written English,Written English,right,asked for in text,required,exact
+JD039,Customer Support Intern,Brightlane Retail,Microsoft Excel,Microsoft Excel,right,asked for in text,required,exact
+JD039,Customer Support Intern,Brightlane Retail,Teamwork,,wrong,not on the skill list,,off_list
+JD039,Customer Support Intern,Brightlane Retail,Customer Support,Customer Support,right,asked for in text,required,exact
+JD040,HR Intern,Orbit Logistics,Recruiting,Recruiting,right,asked for in text,required,exact
+JD040,HR Intern,Orbit Logistics,Microsoft Excel,Microsoft Excel,right,asked for in text,required,exact
+JD040,HR Intern,Orbit Logistics,Interviewing,Interviewing,right,asked for in text,required,exact
+JD040,HR Intern,Orbit Logistics,Leadership,,wrong,not on the skill list,,off_list
+JD040,HR Intern,Orbit Logistics,SAP,SAP,wrong,on the list but not asked for in text,,exact
+JD040,HR Intern,Orbit Logistics,HR Operations,HR Operations,right,asked for in text,optional,exact
+JD041,Data Analyst Intern,Nimbus AI Labs,Machine Learning,Machine Learning,wrong,on the list but not asked for in text,,exact
+JD041,Data Analyst Intern,Nimbus AI Labs,Data Cleaning,Data Cleaning,right,asked for in text,required,exact
+JD041,Data Analyst Intern,Nimbus AI Labs,Microsoft Excel,Microsoft Excel,right,asked for in text,required,exact
+JD041,Data Analyst Intern,Nimbus AI Labs,,Power BI,missed,required skill not tagged,required,
+JD041,Data Analyst Intern,Nimbus AI Labs,,SQL,missed,optional skill not tagged,optional,
+JD042,Frontend Developer Intern,Vayu Mobility,JavaScript,JavaScript,right,asked for in text,required,exact
+JD042,Frontend Developer Intern,Vayu Mobility,Git,Git,right,asked for in text,required,exact
+JD042,Frontend Developer Intern,Vayu Mobility,React,React,right,asked for in text,required,exact
+JD042,Frontend Developer Intern,Vayu Mobility,,CSS,missed,optional skill not tagged,optional,
+JD043,Backend Developer Intern,Pebble Health,Node,Node.js,right,asked for in text (non-list name),required,synonym
+JD043,Backend Developer Intern,Pebble Health,Git,Git,right,asked for in text,optional,exact
+JD043,Backend Developer Intern,Pebble Health,,REST APIs,missed,required skill not tagged,required,
+JD043,Backend Developer Intern,Pebble Health,,PostgreSQL,missed,required skill not tagged,required,
+JD044,Content Writer Intern,Orbit Logistics,SAP,SAP,wrong,on the list but not asked for in text,,exact
+JD044,Content Writer Intern,Orbit Logistics,Research,Research,right,asked for in text,optional,exact
+JD044,Content Writer Intern,Orbit Logistics,Content Writing,Content Writing,right,asked for in text,required,exact
+JD044,Content Writer Intern,Orbit Logistics,SEO,SEO,right,asked for in text,required,exact
+JD044,Content Writer Intern,Orbit Logistics,,Copy Editing,missed,required skill not tagged,required,
+JD045,Marketing Intern,Pebble Health,Email Marketing,Email Marketing,right,asked for in text,required,exact
+JD045,Marketing Intern,Pebble Health,Social Media,Social Media Marketing,right,asked for in text (non-list name),required,synonym
+JD045,Marketing Intern,Pebble Health,,Copywriting,missed,required skill not tagged,required,
+JD045,Marketing Intern,Pebble Health,,Canva,missed,optional skill not tagged,optional,
+JD046,UI/UX Design Intern,Kite Learning,Wireframing,Wireframing,right,asked for in text,optional,exact
+JD046,UI/UX Design Intern,Kite Learning,Prototyping,Prototyping,right,asked for in text,required,exact
+JD046,UI/UX Design Intern,Kite Learning,User Research,User Research,right,asked for in text,required,exact
+JD046,UI/UX Design Intern,Kite Learning,Problem Solving,,wrong,not on the skill list,,off_list
+JD046,UI/UX Design Intern,Kite Learning,,Design Systems,missed,required skill not tagged,required,
+JD046,UI/UX Design Intern,Kite Learning,,Figma,missed,required skill not tagged,required,
+JD047,Finance Intern,Orbit Logistics,Accounting,Accounting,right,asked for in text,optional,exact
+JD047,Finance Intern,Orbit Logistics,Excel,Microsoft Excel,right,asked for in text (non-list name),required,synonym
+JD047,Finance Intern,Orbit Logistics,SAP,SAP,wrong,on the list but not asked for in text,,exact
+JD047,Finance Intern,Orbit Logistics,Tally,Tally,right,asked for in text,required,exact
+JD047,Finance Intern,Orbit Logistics,GST,GST,right,asked for in text,required,exact
+JD047,Finance Intern,Orbit Logistics,Financial Modeling,Financial Modelling,right,asked for in text (non-list name),required,synonym
+JD048,Machine Learning Intern,Saffron Foods,PyTorch,PyTorch,right,asked for in text,optional,exact
+JD048,Machine Learning Intern,Saffron Foods,SQL,SQL,right,asked for in text,required,exact
+JD048,Machine Learning Intern,Saffron Foods,Statistics,Statistics,right,asked for in text,required,exact
+JD048,Machine Learning Intern,Saffron Foods,Python,Python,right,asked for in text,required,exact
+JD048,Machine Learning Intern,Saffron Foods,Pandas,Pandas,right,asked for in text,required,exact
+JD048,Machine Learning Intern,Saffron Foods,ML,Machine Learning,right,asked for in text (non-list name),required,synonym
+JD049,Customer Support Intern,Pebble Health,Written English,Written English,right,asked for in text,required,exact
+JD049,Customer Support Intern,Pebble Health,Zendesk,Zendesk,right,asked for in text,optional,exact
+JD049,Customer Support Intern,Pebble Health,,Microsoft Excel,missed,required skill not tagged,required,
+JD049,Customer Support Intern,Pebble Health,,Customer Support,missed,required skill not tagged,required,
+JD050,HR Intern,Vayu Mobility,Interviewing,Interviewing,right,asked for in text,optional,exact
+JD050,HR Intern,Vayu Mobility,Excel,Microsoft Excel,right,asked for in text (non-list name),required,synonym
+JD050,HR Intern,Vayu Mobility,HR Operations,HR Operations,right,asked for in text,required,exact
+JD050,HR Intern,Vayu Mobility,Recruiting,Recruiting,right,asked for in text,required,exact

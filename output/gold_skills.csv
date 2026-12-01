@@ -1,0 +1,228 @@
+jd_id,skill,level,evidence,phrasing,position,list_length
+JD001,Python,required,"We need someone who knows Python, Statistics and Microsoft Excel.",We need someone who knows,1.0,3.0
+JD001,Statistics,required,"We need someone who knows Python, Statistics and Microsoft Excel.",We need someone who knows,2.0,3.0
+JD001,Microsoft Excel,required,"We need someone who knows Python, Statistics and Microsoft Excel.",We need someone who knows,3.0,3.0
+JD001,Data Cleaning,optional,"Data Cleaning is a plus, not a must.",,,
+JD002,React,required,"You will use React, TypeScript, CSS and JavaScript every day.",You will use ... every day,1.0,4.0
+JD002,TypeScript,required,"You will use React, TypeScript, CSS and JavaScript every day.",You will use ... every day,2.0,4.0
+JD002,CSS,required,"You will use React, TypeScript, CSS and JavaScript every day.",You will use ... every day,3.0,4.0
+JD002,JavaScript,required,"You will use React, TypeScript, CSS and JavaScript every day.",You will use ... every day,4.0,4.0
+JD002,HTML,optional,Nice to have: HTML.,,,
+JD003,Docker,required,"You must be comfortable with Docker, REST APIs, PostgreSQL, Node.js and Git.",You must be comfortable with,1.0,5.0
+JD003,REST APIs,required,"You must be comfortable with Docker, REST APIs, PostgreSQL, Node.js and Git.",You must be comfortable with,2.0,5.0
+JD003,PostgreSQL,required,"You must be comfortable with Docker, REST APIs, PostgreSQL, Node.js and Git.",You must be comfortable with,3.0,5.0
+JD003,Node.js,required,"You must be comfortable with Docker, REST APIs, PostgreSQL, Node.js and Git.",You must be comfortable with,4.0,5.0
+JD003,Git,required,"You must be comfortable with Docker, REST APIs, PostgreSQL, Node.js and Git.",You must be comfortable with,5.0,5.0
+JD003,Python,optional,Bonus if you have used Python.,,,
+JD004,Content Writing,required,"We need someone who knows Content Writing, Research and WordPress.",We need someone who knows,1.0,3.0
+JD004,Research,required,"We need someone who knows Content Writing, Research and WordPress.",We need someone who knows,2.0,3.0
+JD004,WordPress,required,"We need someone who knows Content Writing, Research and WordPress.",We need someone who knows,3.0,3.0
+JD004,SEO,optional,Bonus if you have used SEO.,,,
+JD005,Canva,required,"We need someone who knows Canva, Email Marketing, Copywriting and Google Analytics.",We need someone who knows,1.0,4.0
+JD005,Email Marketing,required,"We need someone who knows Canva, Email Marketing, Copywriting and Google Analytics.",We need someone who knows,2.0,4.0
+JD005,Copywriting,required,"We need someone who knows Canva, Email Marketing, Copywriting and Google Analytics.",We need someone who knows,3.0,4.0
+JD005,Google Analytics,required,"We need someone who knows Canva, Email Marketing, Copywriting and Google Analytics.",We need someone who knows,4.0,4.0
+JD005,Social Media Marketing,optional,Bonus if you have used Social Media Marketing.,,,
+JD006,Wireframing,required,"You will use Wireframing, User Research, Figma and Design Systems every day.",You will use ... every day,1.0,4.0
+JD006,User Research,required,"You will use Wireframing, User Research, Figma and Design Systems every day.",You will use ... every day,2.0,4.0
+JD006,Figma,required,"You will use Wireframing, User Research, Figma and Design Systems every day.",You will use ... every day,3.0,4.0
+JD006,Design Systems,required,"You will use Wireframing, User Research, Figma and Design Systems every day.",You will use ... every day,4.0,4.0
+JD006,Prototyping,optional,Nice to have: Prototyping.,,,
+JD007,Financial Modelling,required,"We need someone who knows Financial Modelling, Microsoft Excel, Accounting and GST.",We need someone who knows,1.0,4.0
+JD007,Microsoft Excel,required,"We need someone who knows Financial Modelling, Microsoft Excel, Accounting and GST.",We need someone who knows,2.0,4.0
+JD007,Accounting,required,"We need someone who knows Financial Modelling, Microsoft Excel, Accounting and GST.",We need someone who knows,3.0,4.0
+JD007,GST,required,"We need someone who knows Financial Modelling, Microsoft Excel, Accounting and GST.",We need someone who knows,4.0,4.0
+JD007,Tally,optional,Bonus if you have used Tally.,,,
+JD008,PyTorch,required,"You will use PyTorch, Python, SQL, Machine Learning and Statistics every day.",You will use ... every day,1.0,5.0
+JD008,Python,required,"You will use PyTorch, Python, SQL, Machine Learning and Statistics every day.",You will use ... every day,2.0,5.0
+JD008,SQL,required,"You will use PyTorch, Python, SQL, Machine Learning and Statistics every day.",You will use ... every day,3.0,5.0
+JD008,Machine Learning,required,"You will use PyTorch, Python, SQL, Machine Learning and Statistics every day.",You will use ... every day,4.0,5.0
+JD008,Statistics,required,"You will use PyTorch, Python, SQL, Machine Learning and Statistics every day.",You will use ... every day,5.0,5.0
+JD008,Pandas,optional,Bonus if you have used Pandas.,,,
+JD009,Customer Support,required,"We need someone who knows Customer Support, Microsoft Excel and Written English.",We need someone who knows,1.0,3.0
+JD009,Microsoft Excel,required,"We need someone who knows Customer Support, Microsoft Excel and Written English.",We need someone who knows,2.0,3.0
+JD009,Written English,required,"We need someone who knows Customer Support, Microsoft Excel and Written English.",We need someone who knows,3.0,3.0
+JD009,Zendesk,optional,Bonus if you have used Zendesk.,,,
+JD010,Recruiting,required,"You will use Recruiting, Interviewing and HR Operations every day.",You will use ... every day,1.0,3.0
+JD010,Interviewing,required,"You will use Recruiting, Interviewing and HR Operations every day.",You will use ... every day,2.0,3.0
+JD010,HR Operations,required,"You will use Recruiting, Interviewing and HR Operations every day.",You will use ... every day,3.0,3.0
+JD010,Microsoft Excel,optional,"Microsoft Excel is a plus, not a must.",,,
+JD011,Data Cleaning,required,"You must be comfortable with Data Cleaning, SQL, Tableau, Microsoft Excel and Power BI.",You must be comfortable with,1.0,5.0
+JD011,SQL,required,"You must be comfortable with Data Cleaning, SQL, Tableau, Microsoft Excel and Power BI.",You must be comfortable with,2.0,5.0
+JD011,Tableau,required,"You must be comfortable with Data Cleaning, SQL, Tableau, Microsoft Excel and Power BI.",You must be comfortable with,3.0,5.0
+JD011,Microsoft Excel,required,"You must be comfortable with Data Cleaning, SQL, Tableau, Microsoft Excel and Power BI.",You must be comfortable with,4.0,5.0
+JD011,Power BI,required,"You must be comfortable with Data Cleaning, SQL, Tableau, Microsoft Excel and Power BI.",You must be comfortable with,5.0,5.0
+JD011,Python,optional,Bonus if you have used Python.,,,
+JD012,CSS,required,"You will use CSS, TypeScript and Git every day.",You will use ... every day,1.0,3.0
+JD012,TypeScript,required,"You will use CSS, TypeScript and Git every day.",You will use ... every day,2.0,3.0
+JD012,Git,required,"You will use CSS, TypeScript and Git every day.",You will use ... every day,3.0,3.0
+JD012,HTML,optional,Bonus if you have used HTML.,,,
+JD013,Node.js,required,"You will use Node.js, PostgreSQL and Python every day.",You will use ... every day,1.0,3.0
+JD013,PostgreSQL,required,"You will use Node.js, PostgreSQL and Python every day.",You will use ... every day,2.0,3.0
+JD013,Python,required,"You will use Node.js, PostgreSQL and Python every day.",You will use ... every day,3.0,3.0
+JD013,Docker,optional,Nice to have: Docker.,,,
+JD014,Research,required,"We need someone who knows Research, SEO and Content Writing.",We need someone who knows,1.0,3.0
+JD014,SEO,required,"We need someone who knows Research, SEO and Content Writing.",We need someone who knows,2.0,3.0
+JD014,Content Writing,required,"We need someone who knows Research, SEO and Content Writing.",We need someone who knows,3.0,3.0
+JD014,WordPress,optional,"WordPress is a plus, not a must.",,,
+JD015,Email Marketing,required,"You must be comfortable with Email Marketing, Copywriting, Google Analytics and Canva.",You must be comfortable with,1.0,4.0
+JD015,Copywriting,required,"You must be comfortable with Email Marketing, Copywriting, Google Analytics and Canva.",You must be comfortable with,2.0,4.0
+JD015,Google Analytics,required,"You must be comfortable with Email Marketing, Copywriting, Google Analytics and Canva.",You must be comfortable with,3.0,4.0
+JD015,Canva,required,"You must be comfortable with Email Marketing, Copywriting, Google Analytics and Canva.",You must be comfortable with,4.0,4.0
+JD015,Social Media Marketing,optional,Bonus if you have used Social Media Marketing.,,,
+JD016,Prototyping,required,"You must be comfortable with Prototyping, Figma and Design Systems.",You must be comfortable with,1.0,3.0
+JD016,Figma,required,"You must be comfortable with Prototyping, Figma and Design Systems.",You must be comfortable with,2.0,3.0
+JD016,Design Systems,required,"You must be comfortable with Prototyping, Figma and Design Systems.",You must be comfortable with,3.0,3.0
+JD016,Wireframing,optional,Nice to have: Wireframing.,,,
+JD017,Tally,required,"Required: Tally, Accounting and Financial Modelling.",Required:,1.0,3.0
+JD017,Accounting,required,"Required: Tally, Accounting and Financial Modelling.",Required:,2.0,3.0
+JD017,Financial Modelling,required,"Required: Tally, Accounting and Financial Modelling.",Required:,3.0,3.0
+JD017,GST,optional,Bonus if you have used GST.,,,
+JD018,Machine Learning,required,"Required: Machine Learning, Pandas, SQL and PyTorch.",Required:,1.0,4.0
+JD018,Pandas,required,"Required: Machine Learning, Pandas, SQL and PyTorch.",Required:,2.0,4.0
+JD018,SQL,required,"Required: Machine Learning, Pandas, SQL and PyTorch.",Required:,3.0,4.0
+JD018,PyTorch,required,"Required: Machine Learning, Pandas, SQL and PyTorch.",Required:,4.0,4.0
+JD018,Statistics,optional,Bonus if you have used Statistics.,,,
+JD019,Microsoft Excel,required,"We need someone who knows Microsoft Excel, Customer Support and Written English.",We need someone who knows,1.0,3.0
+JD019,Customer Support,required,"We need someone who knows Microsoft Excel, Customer Support and Written English.",We need someone who knows,2.0,3.0
+JD019,Written English,required,"We need someone who knows Microsoft Excel, Customer Support and Written English.",We need someone who knows,3.0,3.0
+JD019,Zendesk,optional,Bonus if you have used Zendesk.,,,
+JD020,Recruiting,required,"We need someone who knows Recruiting, Microsoft Excel and Interviewing.",We need someone who knows,1.0,3.0
+JD020,Microsoft Excel,required,"We need someone who knows Recruiting, Microsoft Excel and Interviewing.",We need someone who knows,2.0,3.0
+JD020,Interviewing,required,"We need someone who knows Recruiting, Microsoft Excel and Interviewing.",We need someone who knows,3.0,3.0
+JD020,HR Operations,optional,"HR Operations is a plus, not a must.",,,
+JD021,SQL,required,"Required: SQL, Tableau, Data Cleaning and Statistics.",Required:,1.0,4.0
+JD021,Tableau,required,"Required: SQL, Tableau, Data Cleaning and Statistics.",Required:,2.0,4.0
+JD021,Data Cleaning,required,"Required: SQL, Tableau, Data Cleaning and Statistics.",Required:,3.0,4.0
+JD021,Statistics,required,"Required: SQL, Tableau, Data Cleaning and Statistics.",Required:,4.0,4.0
+JD021,Python,optional,Nice to have: Python.,,,
+JD022,TypeScript,required,"We need someone who knows TypeScript, CSS, React, HTML and JavaScript.",We need someone who knows,1.0,5.0
+JD022,CSS,required,"We need someone who knows TypeScript, CSS, React, HTML and JavaScript.",We need someone who knows,2.0,5.0
+JD022,React,required,"We need someone who knows TypeScript, CSS, React, HTML and JavaScript.",We need someone who knows,3.0,5.0
+JD022,HTML,required,"We need someone who knows TypeScript, CSS, React, HTML and JavaScript.",We need someone who knows,4.0,5.0
+JD022,JavaScript,required,"We need someone who knows TypeScript, CSS, React, HTML and JavaScript.",We need someone who knows,5.0,5.0
+JD022,Git,optional,"Git is a plus, not a must.",,,
+JD023,Python,required,"We need someone who knows Python, Docker, Node.js and REST APIs.",We need someone who knows,1.0,4.0
+JD023,Docker,required,"We need someone who knows Python, Docker, Node.js and REST APIs.",We need someone who knows,2.0,4.0
+JD023,Node.js,required,"We need someone who knows Python, Docker, Node.js and REST APIs.",We need someone who knows,3.0,4.0
+JD023,REST APIs,required,"We need someone who knows Python, Docker, Node.js and REST APIs.",We need someone who knows,4.0,4.0
+JD023,PostgreSQL,optional,Bonus if you have used PostgreSQL.,,,
+JD024,WordPress,required,"We need someone who knows WordPress, Copy Editing and SEO.",We need someone who knows,1.0,3.0
+JD024,Copy Editing,required,"We need someone who knows WordPress, Copy Editing and SEO.",We need someone who knows,2.0,3.0
+JD024,SEO,required,"We need someone who knows WordPress, Copy Editing and SEO.",We need someone who knows,3.0,3.0
+JD024,Research,optional,"Research is a plus, not a must.",,,
+JD025,Canva,required,"We need someone who knows Canva, Google Analytics and Email Marketing.",We need someone who knows,1.0,3.0
+JD025,Google Analytics,required,"We need someone who knows Canva, Google Analytics and Email Marketing.",We need someone who knows,2.0,3.0
+JD025,Email Marketing,required,"We need someone who knows Canva, Google Analytics and Email Marketing.",We need someone who knows,3.0,3.0
+JD025,Social Media Marketing,optional,"Social Media Marketing is a plus, not a must.",,,
+JD026,Wireframing,required,"We need someone who knows Wireframing, Design Systems and Figma.",We need someone who knows,1.0,3.0
+JD026,Design Systems,required,"We need someone who knows Wireframing, Design Systems and Figma.",We need someone who knows,2.0,3.0
+JD026,Figma,required,"We need someone who knows Wireframing, Design Systems and Figma.",We need someone who knows,3.0,3.0
+JD026,Prototyping,optional,"Prototyping is a plus, not a must.",,,
+JD027,GST,required,"You will use GST, Accounting, Tally and Financial Modelling every day.",You will use ... every day,1.0,4.0
+JD027,Accounting,required,"You will use GST, Accounting, Tally and Financial Modelling every day.",You will use ... every day,2.0,4.0
+JD027,Tally,required,"You will use GST, Accounting, Tally and Financial Modelling every day.",You will use ... every day,3.0,4.0
+JD027,Financial Modelling,required,"You will use GST, Accounting, Tally and Financial Modelling every day.",You will use ... every day,4.0,4.0
+JD027,Microsoft Excel,optional,Nice to have: Microsoft Excel.,,,
+JD028,Machine Learning,required,"You will use Machine Learning, Pandas and PyTorch every day.",You will use ... every day,1.0,3.0
+JD028,Pandas,required,"You will use Machine Learning, Pandas and PyTorch every day.",You will use ... every day,2.0,3.0
+JD028,PyTorch,required,"You will use Machine Learning, Pandas and PyTorch every day.",You will use ... every day,3.0,3.0
+JD028,Python,optional,Bonus if you have used Python.,,,
+JD029,Microsoft Excel,required,"You must be comfortable with Microsoft Excel, Written English and Zendesk.",You must be comfortable with,1.0,3.0
+JD029,Written English,required,"You must be comfortable with Microsoft Excel, Written English and Zendesk.",You must be comfortable with,2.0,3.0
+JD029,Zendesk,required,"You must be comfortable with Microsoft Excel, Written English and Zendesk.",You must be comfortable with,3.0,3.0
+JD029,Customer Support,optional,Nice to have: Customer Support.,,,
+JD030,Microsoft Excel,required,"Required: Microsoft Excel, HR Operations and Recruiting.",Required:,1.0,3.0
+JD030,HR Operations,required,"Required: Microsoft Excel, HR Operations and Recruiting.",Required:,2.0,3.0
+JD030,Recruiting,required,"Required: Microsoft Excel, HR Operations and Recruiting.",Required:,3.0,3.0
+JD030,Interviewing,optional,"Interviewing is a plus, not a must.",,,
+JD031,Data Cleaning,required,"You will use Data Cleaning, Microsoft Excel, Python and Statistics every day.",You will use ... every day,1.0,4.0
+JD031,Microsoft Excel,required,"You will use Data Cleaning, Microsoft Excel, Python and Statistics every day.",You will use ... every day,2.0,4.0
+JD031,Python,required,"You will use Data Cleaning, Microsoft Excel, Python and Statistics every day.",You will use ... every day,3.0,4.0
+JD031,Statistics,required,"You will use Data Cleaning, Microsoft Excel, Python and Statistics every day.",You will use ... every day,4.0,4.0
+JD031,SQL,optional,"SQL is a plus, not a must.",,,
+JD032,React,required,"You will use React, HTML, JavaScript and Git every day.",You will use ... every day,1.0,4.0
+JD032,HTML,required,"You will use React, HTML, JavaScript and Git every day.",You will use ... every day,2.0,4.0
+JD032,JavaScript,required,"You will use React, HTML, JavaScript and Git every day.",You will use ... every day,3.0,4.0
+JD032,Git,required,"You will use React, HTML, JavaScript and Git every day.",You will use ... every day,4.0,4.0
+JD032,CSS,optional,Bonus if you have used CSS.,,,
+JD033,Python,required,"Required: Python, Node.js, PostgreSQL and Git.",Required:,1.0,4.0
+JD033,Node.js,required,"Required: Python, Node.js, PostgreSQL and Git.",Required:,2.0,4.0
+JD033,PostgreSQL,required,"Required: Python, Node.js, PostgreSQL and Git.",Required:,3.0,4.0
+JD033,Git,required,"Required: Python, Node.js, PostgreSQL and Git.",Required:,4.0,4.0
+JD033,REST APIs,optional,Nice to have: REST APIs.,,,
+JD034,WordPress,required,"You will use WordPress, Research and Content Writing every day.",You will use ... every day,1.0,3.0
+JD034,Research,required,"You will use WordPress, Research and Content Writing every day.",You will use ... every day,2.0,3.0
+JD034,Content Writing,required,"You will use WordPress, Research and Content Writing every day.",You will use ... every day,3.0,3.0
+JD034,SEO,optional,Nice to have: SEO.,,,
+JD035,Email Marketing,required,"You will use Email Marketing, Google Analytics, Copywriting and Canva every day.",You will use ... every day,1.0,4.0
+JD035,Google Analytics,required,"You will use Email Marketing, Google Analytics, Copywriting and Canva every day.",You will use ... every day,2.0,4.0
+JD035,Copywriting,required,"You will use Email Marketing, Google Analytics, Copywriting and Canva every day.",You will use ... every day,3.0,4.0
+JD035,Canva,required,"You will use Email Marketing, Google Analytics, Copywriting and Canva every day.",You will use ... every day,4.0,4.0
+JD035,Social Media Marketing,optional,Nice to have: Social Media Marketing.,,,
+JD036,User Research,required,"Required: User Research, Figma and Wireframing.",Required:,1.0,3.0
+JD036,Figma,required,"Required: User Research, Figma and Wireframing.",Required:,2.0,3.0
+JD036,Wireframing,required,"Required: User Research, Figma and Wireframing.",Required:,3.0,3.0
+JD036,Design Systems,optional,"Design Systems is a plus, not a must.",,,
+JD037,Financial Modelling,required,"You will use Financial Modelling, Tally and Accounting every day.",You will use ... every day,1.0,3.0
+JD037,Tally,required,"You will use Financial Modelling, Tally and Accounting every day.",You will use ... every day,2.0,3.0
+JD037,Accounting,required,"You will use Financial Modelling, Tally and Accounting every day.",You will use ... every day,3.0,3.0
+JD037,GST,optional,Bonus if you have used GST.,,,
+JD038,Pandas,required,"You must be comfortable with Pandas, SQL, Python, PyTorch and Statistics.",You must be comfortable with,1.0,5.0
+JD038,SQL,required,"You must be comfortable with Pandas, SQL, Python, PyTorch and Statistics.",You must be comfortable with,2.0,5.0
+JD038,Python,required,"You must be comfortable with Pandas, SQL, Python, PyTorch and Statistics.",You must be comfortable with,3.0,5.0
+JD038,PyTorch,required,"You must be comfortable with Pandas, SQL, Python, PyTorch and Statistics.",You must be comfortable with,4.0,5.0
+JD038,Statistics,required,"You must be comfortable with Pandas, SQL, Python, PyTorch and Statistics.",You must be comfortable with,5.0,5.0
+JD038,Machine Learning,optional,Bonus if you have used Machine Learning.,,,
+JD039,Microsoft Excel,required,"You will use Microsoft Excel, Customer Support and Written English every day.",You will use ... every day,1.0,3.0
+JD039,Customer Support,required,"You will use Microsoft Excel, Customer Support and Written English every day.",You will use ... every day,2.0,3.0
+JD039,Written English,required,"You will use Microsoft Excel, Customer Support and Written English every day.",You will use ... every day,3.0,3.0
+JD039,Zendesk,optional,"Zendesk is a plus, not a must.",,,
+JD040,Recruiting,required,"Required: Recruiting, Interviewing and Microsoft Excel.",Required:,1.0,3.0
+JD040,Interviewing,required,"Required: Recruiting, Interviewing and Microsoft Excel.",Required:,2.0,3.0
+JD040,Microsoft Excel,required,"Required: Recruiting, Interviewing and Microsoft Excel.",Required:,3.0,3.0
+JD040,HR Operations,optional,"HR Operations is a plus, not a must.",,,
+JD041,Power BI,required,"You must be comfortable with Power BI, Data Cleaning and Microsoft Excel.",You must be comfortable with,1.0,3.0
+JD041,Data Cleaning,required,"You must be comfortable with Power BI, Data Cleaning and Microsoft Excel.",You must be comfortable with,2.0,3.0
+JD041,Microsoft Excel,required,"You must be comfortable with Power BI, Data Cleaning and Microsoft Excel.",You must be comfortable with,3.0,3.0
+JD041,SQL,optional,Bonus if you have used SQL.,,,
+JD042,JavaScript,required,"We need someone who knows JavaScript, React and Git.",We need someone who knows,1.0,3.0
+JD042,React,required,"We need someone who knows JavaScript, React and Git.",We need someone who knows,2.0,3.0
+JD042,Git,required,"We need someone who knows JavaScript, React and Git.",We need someone who knows,3.0,3.0
+JD042,CSS,optional,"CSS is a plus, not a must.",,,
+JD043,REST APIs,required,"Required: REST APIs, PostgreSQL and Node.js.",Required:,1.0,3.0
+JD043,PostgreSQL,required,"Required: REST APIs, PostgreSQL and Node.js.",Required:,2.0,3.0
+JD043,Node.js,required,"Required: REST APIs, PostgreSQL and Node.js.",Required:,3.0,3.0
+JD043,Git,optional,Nice to have: Git.,,,
+JD044,SEO,required,"Required: SEO, Content Writing and Copy Editing.",Required:,1.0,3.0
+JD044,Content Writing,required,"Required: SEO, Content Writing and Copy Editing.",Required:,2.0,3.0
+JD044,Copy Editing,required,"Required: SEO, Content Writing and Copy Editing.",Required:,3.0,3.0
+JD044,Research,optional,Bonus if you have used Research.,,,
+JD045,Copywriting,required,"You will use Copywriting, Email Marketing and Social Media Marketing every day.",You will use ... every day,1.0,3.0
+JD045,Email Marketing,required,"You will use Copywriting, Email Marketing and Social Media Marketing every day.",You will use ... every day,2.0,3.0
+JD045,Social Media Marketing,required,"You will use Copywriting, Email Marketing and Social Media Marketing every day.",You will use ... every day,3.0,3.0
+JD045,Canva,optional,Nice to have: Canva.,,,
+JD046,User Research,required,"You will use User Research, Design Systems, Figma and Prototyping every day.",You will use ... every day,1.0,4.0
+JD046,Design Systems,required,"You will use User Research, Design Systems, Figma and Prototyping every day.",You will use ... every day,2.0,4.0
+JD046,Figma,required,"You will use User Research, Design Systems, Figma and Prototyping every day.",You will use ... every day,3.0,4.0
+JD046,Prototyping,required,"You will use User Research, Design Systems, Figma and Prototyping every day.",You will use ... every day,4.0,4.0
+JD046,Wireframing,optional,Nice to have: Wireframing.,,,
+JD047,Tally,required,"You will use Tally, Financial Modelling, GST and Microsoft Excel every day.",You will use ... every day,1.0,4.0
+JD047,Financial Modelling,required,"You will use Tally, Financial Modelling, GST and Microsoft Excel every day.",You will use ... every day,2.0,4.0
+JD047,GST,required,"You will use Tally, Financial Modelling, GST and Microsoft Excel every day.",You will use ... every day,3.0,4.0
+JD047,Microsoft Excel,required,"You will use Tally, Financial Modelling, GST and Microsoft Excel every day.",You will use ... every day,4.0,4.0
+JD047,Accounting,optional,Nice to have: Accounting.,,,
+JD048,Pandas,required,"You will use Pandas, Python, Machine Learning, SQL and Statistics every day.",You will use ... every day,1.0,5.0
+JD048,Python,required,"You will use Pandas, Python, Machine Learning, SQL and Statistics every day.",You will use ... every day,2.0,5.0
+JD048,Machine Learning,required,"You will use Pandas, Python, Machine Learning, SQL and Statistics every day.",You will use ... every day,3.0,5.0
+JD048,SQL,required,"You will use Pandas, Python, Machine Learning, SQL and Statistics every day.",You will use ... every day,4.0,5.0
+JD048,Statistics,required,"You will use Pandas, Python, Machine Learning, SQL and Statistics every day.",You will use ... every day,5.0,5.0
+JD048,PyTorch,optional,Bonus if you have used PyTorch.,,,
+JD049,Microsoft Excel,required,"You will use Microsoft Excel, Customer Support and Written English every day.",You will use ... every day,1.0,3.0
+JD049,Customer Support,required,"You will use Microsoft Excel, Customer Support and Written English every day.",You will use ... every day,2.0,3.0
+JD049,Written English,required,"You will use Microsoft Excel, Customer Support and Written English every day.",You will use ... every day,3.0,3.0
+JD049,Zendesk,optional,"Zendesk is a plus, not a must.",,,
+JD050,HR Operations,required,"Required: HR Operations, Microsoft Excel and Recruiting.",Required:,1.0,3.0
+JD050,Microsoft Excel,required,"Required: HR Operations, Microsoft Excel and Recruiting.",Required:,2.0,3.0
+JD050,Recruiting,required,"Required: HR Operations, Microsoft Excel and Recruiting.",Required:,3.0,3.0
+JD050,Interviewing,optional,Nice to have: Interviewing.,,,

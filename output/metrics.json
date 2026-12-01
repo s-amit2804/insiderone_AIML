@@ -1,0 +1,118 @@
+{
+  "counts": {
+    "tags": 200,
+    "right_lenient": 172,
+    "right_strict": 154,
+    "wrong": 28,
+    "wrong_off_list": 16,
+    "wrong_not_in_text": 12,
+    "duplicates": 0,
+    "synonym_labels": 18,
+    "required_total": 177,
+    "required_tagged": 152,
+    "required_tagged_strict": 134,
+    "required_missed": 25,
+    "optional_total": 50,
+    "optional_tagged": 20,
+    "optional_missed": 30
+  },
+  "headline_pct": {
+    "precision_lenient": 86.0,
+    "precision_strict": 77.0,
+    "required_recall": 85.9,
+    "required_recall_strict": 75.7,
+    "required_miss_rate": 14.1,
+    "optional_recall": 40.0
+  },
+  "ci95_pct": {
+    "precision_lenient": [
+      82.4,
+      89.6
+    ],
+    "precision_strict": [
+      71.8,
+      82.1
+    ],
+    "required_recall": [
+      80.1,
+      91.0
+    ],
+    "required_recall_strict": [
+      68.9,
+      82.5
+    ],
+    "required_miss_rate": [
+      9.0,
+      19.9
+    ],
+    "optional_recall": [
+      26.0,
+      54.0
+    ]
+  },
+  "jds": 50,
+  "jds_fully_right": 14,
+  "jds_fully_right_strict": 9,
+  "patterns": {
+    "P1_not_in_text": 12,
+    "P2_off_list": 16,
+    "P2_synonym_labels": 18,
+    "P3_missed_required": 25
+  },
+  "p1_companies": [
+    "Kosha Fintech",
+    "Lumen Cloud Systems",
+    "Nimbus AI Labs",
+    "Orbit Logistics"
+  ],
+  "p1_jds_hit": 12,
+  "p1_jds_from_those_companies": 16,
+  "fix": {
+    "counts": {
+      "tags": 172,
+      "right_lenient": 172,
+      "right_strict": 172,
+      "wrong": 0,
+      "wrong_off_list": 0,
+      "wrong_not_in_text": 0,
+      "duplicates": 0,
+      "synonym_labels": 0,
+      "required_total": 177,
+      "required_tagged": 152,
+      "required_tagged_strict": 152,
+      "required_missed": 25,
+      "optional_total": 50,
+      "optional_tagged": 20,
+      "optional_missed": 30
+    },
+    "headline_pct": {
+      "precision_lenient": 100.0,
+      "precision_strict": 100.0,
+      "required_recall": 85.9,
+      "required_recall_strict": 85.9,
+      "required_miss_rate": 14.1,
+      "optional_recall": 40.0
+    },
+    "tags_dropped": 28
+  },
+  "misses": {
+    "every_day_phrasing": [
+      13,
+      69
+    ],
+    "other_phrasing": [
+      12,
+      108
+    ],
+    "fisher_p_phrasing": 0.185,
+    "title_echo": [
+      3,
+      8
+    ],
+    "not_title_echo": [
+      22,
+      169
+    ],
+    "fisher_p_title_echo": 0.086
+  }
+}

@@ -1,0 +1,16 @@
+measure,before,after
+tags,200,172
+right_lenient,172,172
+right_strict,154,172
+wrong,28,0
+wrong_off_list,16,0
+wrong_not_in_text,12,0
+duplicates,0,0
+synonym_labels,18,0
+required_total,177,177
+required_tagged,152,152
+required_tagged_strict,134,152
+required_missed,25,25
+optional_total,50,50
+optional_tagged,20,20
+optional_missed,30,30

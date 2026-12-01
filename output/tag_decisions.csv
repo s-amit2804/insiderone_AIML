@@ -1,0 +1,62 @@
+model_tag,kind,maps_to,times_used
+API,synonym,REST APIs,1
+Accounting,exact,Accounting,4
+Blockchain,exact,Blockchain,3
+CSS,exact,CSS,3
+Canva,exact,Canva,3
+Communication,off_list,,2
+Content Writing,exact,Content Writing,3
+Copy Editing,exact,Copy Editing,1
+Copywriting,exact,Copywriting,3
+Customer Support,exact,Customer Support,4
+Data Cleaning,exact,Data Cleaning,4
+Design Systems,exact,Design Systems,3
+Docker,exact,Docker,2
+Email Marketing,exact,Email Marketing,5
+Excel,synonym,Microsoft Excel,5
+Figma,exact,Figma,3
+Financial Modeling,synonym,Financial Modelling,4
+Financial Modelling,exact,Financial Modelling,1
+GST,exact,GST,2
+Git,exact,Git,6
+Google Analytics,exact,Google Analytics,4
+HR Operations,exact,HR Operations,3
+HTML,exact,HTML,1
+Interviewing,exact,Interviewing,3
+JS,synonym,JavaScript,1
+JavaScript,exact,JavaScript,3
+Kubernetes,exact,Kubernetes,3
+Leadership,off_list,,7
+ML,synonym,Machine Learning,1
+Machine Learning,exact,Machine Learning,4
+Microsoft Excel,exact,Microsoft Excel,8
+Node,synonym,Node.js,4
+Node.js,exact,Node.js,1
+Pandas,exact,Pandas,4
+PostgreSQL,exact,PostgreSQL,2
+Postgres,synonym,PostgreSQL,1
+Power BI,exact,Power BI,1
+Problem Solving,off_list,,3
+Prototyping,exact,Prototyping,2
+PyTorch,exact,PyTorch,5
+Python,exact,Python,10
+REST APIs,exact,REST APIs,1
+React,exact,React,3
+Recruiting,exact,Recruiting,5
+Research,exact,Research,4
+SAP,exact,SAP,4
+SEO,exact,SEO,5
+SQL,exact,SQL,6
+Social Media,synonym,Social Media Marketing,1
+Social Media Marketing,exact,Social Media Marketing,2
+Statistics,exact,Statistics,6
+Tableau,exact,Tableau,2
+Tally,exact,Tally,4
+Teamwork,off_list,,3
+Time Management,off_list,,1
+TypeScript,exact,TypeScript,3
+User Research,exact,User Research,3
+Wireframing,exact,Wireframing,4
+WordPress,exact,WordPress,3
+Written English,exact,Written English,4
+Zendesk,exact,Zendesk,3

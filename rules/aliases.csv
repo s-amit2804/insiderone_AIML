@@ -1,0 +1,9 @@
+model_tag,maps_to,reason,ambiguous
+Node,Node.js,short form,no
+JS,JavaScript,abbreviation,no
+Postgres,PostgreSQL,short form,no
+ML,Machine Learning,abbreviation,no
+Excel,Microsoft Excel,short form,no
+Financial Modeling,Financial Modelling,US spelling,no
+API,REST APIs,broader term; accepted only because the description says REST APIs,yes
+Social Media,Social Media Marketing,shortened name,yes
